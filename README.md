@@ -17,3 +17,22 @@ Output: The raw Carbon is transmuted into Graphene-Mycelium Bricks, a high-durab
 
 The Impact
 As a "Toolkit for Civilization" entry, The King’s Chamber offers a non-extractive path to infrastructure. It empowers new pilots and entrepreneurs to establish "Greenhouse" economies that produce value through time and geometry rather than raw force. By integrating blockchain-verified growth timers with physical in-game architecture, Anchor Stone Property Solutions is defining the next generation of survivalist industry: where we don't just mine the world—we grow it.
+
+🚀 How to Run
+To test the King's Chamber logic, ensure you have the Sui CLI installed.
+
+1. Build the Module
+From the project root, run this command to verify the code:
+
+Bash
+sui move build
+2. Run Unit Tests
+To simulate the 24-hour "Electric Soil" growth cycle:
+
+Bash
+sui move test
+3. Deploy to Testnet
+If you have a Sui wallet configured with testnet GAS:
+
+Bash
+sui client publish --gas-budget 100000000
